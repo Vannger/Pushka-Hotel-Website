@@ -1,6 +1,6 @@
 """Switch to the new phone number and show one bed photo of every room first.
 
-The call buttons, WhatsApp and Telegram all use the phone number. MAX has
+The call buttons and WhatsApp use the phone number (Telegram: see 0013). MAX has
 its own link and is left as it is. Suites 5 and 6 already have a photo shown
 first (migration 0011); suites 2, 3 and 4 get their first photo, a view of
 the bed. A fresh site gets the same from photos/photos.json.
