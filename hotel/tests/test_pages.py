@@ -81,10 +81,10 @@ class OnePageTests(TestCase):
 
     def test_real_contacts_are_filled_in_by_migration(self):
         info = HotelInfo.load()
-        self.assertEqual(info.phone, "+7 965 317-40-32")
+        self.assertEqual(info.phone, "+7 965 332-40-27")
         self.assertEqual(info.email, "pushkahotel@yandex.ru")
         response = self.client.get("/ru/")
-        self.assertContains(response, 'href="tel:+79653174032"')
+        self.assertContains(response, 'href="tel:+79653324027"')
         self.assertContains(response, "mailto:pushkahotel@yandex.ru")
 
     def test_room_perks_are_listed(self):
@@ -94,6 +94,7 @@ class OnePageTests(TestCase):
         en = self.client.get("/en/")
         self.assertContains(en, "Windows onto the courtyard")
         self.assertNotContains(ru, "Алкогол")
+        self.assertNotContains(ru, "Тишина и покой")
         self.assertContains(ru, "Как получить бутылку игристого в подарок?")
         self.assertContains(ru, "по воскресеньям — бесплатно")
 
@@ -125,8 +126,8 @@ class OnePageTests(TestCase):
         response = self.client.get("/ru/")
         self.assertContains(response, "Большой Путинковский переулок, 5, Москва")
         self.assertContains(response, "2 минуты пешком от метро «Пушкинская», «Тверская» и «Чеховская»")
-        self.assertContains(response, 'href="https://wa.me/79653174032"')
-        self.assertContains(response, 'href="https://t.me/+79653174032"')
+        self.assertContains(response, 'href="https://wa.me/79653324027"')
+        self.assertContains(response, 'href="https://t.me/+79653324027"')
         self.assertContains(response, 'href="https://max.ru/u/f9LHodD0cOLHhU72vBDy5Bp6WeHujlbYNGtDpc8FmKjgJLkQ11XJA7PH-6o"')
         self.assertContains(response, "yandex.ru/maps/?text=")
         self.assertContains(response, 'class="map"')

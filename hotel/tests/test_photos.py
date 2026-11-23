@@ -162,3 +162,12 @@ class RoomPhotosOnPageTests(TempMediaMixin, TestCase):
         page = self.client.get("/ru/")
         self.assertContains(page, "Фотографии скоро появятся")
         self.assertNotContains(page, "data-gallery")
+
+
+class FeaturedManifestTests(TestCase):
+    def test_one_bed_photo_of_every_shown_room_comes_first(self):
+        manifest = json.loads((Path(__file__).resolve().parents[2] / "photos" / "photos.json").read_text(encoding="utf-8"))
+        featured = {group for group, items in manifest.items() for item in items if item.get("featured")}
+        shown = {"suite-%d" % n for n in Suite.objects.filter(is_active=True).values_list("number", flat=True)}
+        self.assertEqual(featured, shown)
+        self.assertEqual(len(featured), 5)

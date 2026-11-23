@@ -221,11 +221,11 @@ separate suite pages are needed again.
 ## Placeholders to replace
 
 - The phone, email, address, directions and messenger links are filled in by
-  migrations `0005` to `0008`, and can be changed in admin panel → Hotel information.
+  migrations `0005` to `0012`, and can be changed in admin panel → Hotel information.
 - Suites 1 and 7 are hidden because they are not let by the hour.
   Messenger buttons appear only for the messengers that are filled in.
-- The promo texts only promise what the hotel confirmed for every room: quiet, windows
-  onto the courtyard, air conditioning, and complimentary chocolates, water and tea.
+- The promo texts only promise what the hotel confirmed for every room: windows onto the
+  courtyard, air conditioning, toiletry kits and slippers.
 - Alcoholic drinks are mentioned in one plain line only, because Russian law bans
   alcohol advertising online (38-FZ, art. 21). Keep it that way, and keep alcohol
   off the banners.
