@@ -24,7 +24,8 @@
       "file": "01.jpg",
       "alt_ru": "Кровать и туалетный столик",
       "alt_en": "Bed and dressing table",
-      "source": "Room2 5.jpg"
+      "source": "Room2 5.jpg",
+      "featured": true
     },
     {
       "file": "02.jpg",
@@ -56,7 +57,8 @@
       "file": "01.jpg",
       "alt_ru": "Двуспальная кровать и диван у окна",
       "alt_en": "Double bed and sofa by the window",
-      "source": "Room3.jpg"
+      "source": "Room3.jpg",
+      "featured": true
     },
     {
       "file": "02.jpg",
@@ -88,7 +90,8 @@
       "file": "01.jpg",
       "alt_ru": "Кровать с бархатным изголовьем и большое окно",
       "alt_en": "Bed with a velvet headboard and a large window",
-      "source": "Room4 5.jpg"
+      "source": "Room4 5.jpg",
+      "featured": true
     },
     {
       "file": "02.jpg",
@@ -181,6 +184,13 @@
       "alt_ru": "Душевая кабина",
       "alt_en": "Shower cabin",
       "source": "Room5 (11).jpg"
+    },
+    {
+      "file": "12.jpg",
+      "alt_ru": "Кровать у окна",
+      "alt_en": "Bed by the window",
+      "source": "Photo1.jpg",
+      "featured": true
     }
   ],
   "suite-6": [
@@ -255,6 +265,13 @@
       "alt_ru": "Раковина и зеркало",
       "alt_en": "Sink and mirror",
       "source": "Room6 (12).jpg"
+    },
+    {
+      "file": "13.jpg",
+      "alt_ru": "Кровать с мягким изголовьем",
+      "alt_en": "Bed with an upholstered headboard",
+      "source": "Photo2.jpg",
+      "featured": true
     }
   ]
 }
